@@ -1,0 +1,50 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%Cross%,%10%\%CUR_DIR%\%Text%,%10%\%CUR_DIR%\%Hand%,%10%\%CUR_DIR%\%Unavailiable%,%10%\%CUR_DIR%\%Vert%,%10%\%CUR_DIR%\%Horz%,%10%\%CUR_DIR%\%Dgn1%,%10%\%CUR_DIR%\%Dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+
+[Scheme.Cur]
+"01_normal.ani"
+"02_link.ani"
+"03_wait.ani"
+"04_working.ani"
+"05_text.ani"
+"06_no.ani"
+"07_move.ani"
+"08_help.ani"
+"09_precision.ani"
+"10_resize_ns.ani"
+"11_resize_ew.ani"
+"12_resize_nwse.ani"
+"13_resize_nesw.ani"
+"14_alt.ani"
+"15_pen.ani"
+
+[Strings]
+CUR_DIR      = "Cursors\FoxtailPlushCursors"
+SCHEME_NAME  = "Foxtail Ghibli Cursors"
+pointer      = "01_normal.ani"
+help         = "08_help.ani"
+work         = "04_working.ani"
+busy         = "03_wait.ani"
+Cross        = "09_precision.ani"
+Text         = "05_text.ani"
+Hand         = "15_pen.ani"
+Unavailiable = "06_no.ani"
+Vert         = "10_resize_ns.ani"
+Horz         = "11_resize_ew.ani"
+Dgn1         = "12_resize_nwse.ani"
+Dgn2         = "13_resize_nesw.ani"
+move         = "07_move.ani"
+alternate    = "14_alt.ani"
+link         = "02_link.ani"
+pin          = "02_link.ani"
+person       = "02_link.ani"
